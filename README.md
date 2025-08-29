@@ -140,12 +140,16 @@ The goal was to achieve upwards of 99% recall for glioma (the most aggressive ca
 ## Approach
 **[CNN Transfer Learning for Brain Tumor Classification](03_Brain_Tumor_Detector/Brain_Tumor_Detector_MAIN_V3_ipynb.ipynb)**
 
+The first step was to load the dataset and create generators for the data augmentation process. The high performance VGG CNN model was then loaded and the layers were sequentially unlocked with a low learning rate to retrain the CNN via transfer learning. Fine tuning was then performed by adjusting class weights. 
+
 ## Results
 ### Data Augmentation
 93% achieved sollely with horizontal flip, MRI's are standardized images so too much augmentation makes things worse!
 ![data augmentation](03_Brain_Tumor_Detector/images/augmentation.png)
 ### Precision Recall Across Classes
 ![PR curve](03_Brain_Tumor_Detector/images/precision_recall.png)
+### Classification Scores Across Classes
+![Scores](03_Brain_Tumor_Detector/images/results.png)
 ### Confusion Matrix Across Classes
 ![CM](03_Brain_Tumor_Detector/images/confusion_matrix.png)
 
@@ -176,5 +180,5 @@ The goal was to achieve upwards of 99% recall for glioma (the most aggressive ca
 * Tensorflow
 * VGG Model
 
-# Closing Remarks
+# Closing Remarks on Portfolio
 Thank you for taking a look at the coursework I completed with my teammates during our time at Constructor Academy. It was a high paced course but we were taught by incredibly talented and knowledgeable industry-professionals who shared many important lessons on applying these methods in the field. Please do not hesitate to reach out to myself or any of the team members! 
